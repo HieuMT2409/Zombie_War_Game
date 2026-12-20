@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a33ee375ab43754f8df3517bde0ac18, type: 3}
+  m_Name: Weapon_Shotgun
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: Shotgun
+  damage: 12
+  fireRate: 1.4
+  bulletSpeed: 32
+  pelletsPerShot: 6
+  spreadAngle: 7.2
+  recoilKickback: 0.25
+  bulletPrefab: {fileID: 6590991899743883214, guid: ed45e83e90334914c923db3e1f1c02d9, type: 3}
+  muzzleFlashPrefab: {fileID: 100000, guid: 6f8449a4663a4fd44b6140772d4f39f9, type: 3}
+  impactVfxPrefab: {fileID: 100002, guid: 07ed67d00b853b3488d253b0ad752dd7, type: 3}
+  shootSound: {fileID: 8300000, guid: ae2d2db46850b7c47ab85240cdc448f9, type: 3}
